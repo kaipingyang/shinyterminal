@@ -1,0 +1,23 @@
+Package: shinyterminal
+Title: Interactive Terminal Widget for Shiny Applications
+Version: 0.1.0
+Authors@R:
+    person("Kaiping", "Yang", email = "kaiping.yang@beigene.com", role = c("aut", "cre"))
+Description: Embed interactive terminal sessions inside Shiny applications using
+    xterm.js. Supports any CLI tool (bash, python, claude, etc.) with full PTY
+    support including colors, cursor movement, and window resizing. Works behind
+    corporate proxies like Posit Workbench and Posit Connect by routing all
+    communication through Shiny's own WebSocket connection.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    shiny (>= 1.7.0),
+    processx (>= 3.8.0),
+    htmltools,
+    jsonlite
+Suggests:
+    bslib,
+    testthat (>= 3.0.0)
+SystemRequirements: Python 3 with pty module (standard library, Linux/macOS only)

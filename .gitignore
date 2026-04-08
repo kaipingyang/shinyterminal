@@ -1,0 +1,19 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+
+# renv
+renv/library/
+renv/local/
+renv/python/
+renv/staging/
+
+# Python venv
+.venv/
+
+# Misc
+.DS_Store
